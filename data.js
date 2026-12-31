@@ -760,7 +760,7 @@ const RECRUIT_DATA = [
                 value: "- 第三者の権利を侵害するサンプリング音源の使用\n- AI生成音源のそのままの利用\n- ゲーム性を著しく損なう音源の使用"
             }
         ],
-        formUrl: "https://forms.gle/wnV5sYBPoYmRGVdo7"
+        formUrl: "https://forms.gle/5KozSnoE2Qx6t5RD9"
     },
     {
         id: 2,
